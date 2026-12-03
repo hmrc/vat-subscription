@@ -21,9 +21,9 @@ import uk.gov.hmrc.DefaultBuildSettings.*
 RoutesKeys.routesImport := Seq.empty
 
 val appName = "vat-subscription"
-val bootstrapVersion = "10.1.0"
+val bootstrapVersion = "10.9.0"
 ThisBuild / majorVersion := 0
-ThisBuild / scalaVersion := "2.13.16"
+ThisBuild / scalaVersion := "2.13.18"
 lazy val plugins: Seq[Plugins] = Seq.empty
 
 lazy val coverageSettings: Seq[Setting[?]] = {
